@@ -63,9 +63,4 @@ resource "aws_instance" "my_instance" {
   
 }
 
-#state management 
 
-# resource "aws_instance" "my_new_instance" {
-#   ami = "unknown"
-#   instance_type = "unknown"
-# }
