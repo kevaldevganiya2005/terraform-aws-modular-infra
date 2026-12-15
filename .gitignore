@@ -1,0 +1,19 @@
+# Local .terraform directories
+**/.terraform/
+
+# .tfstate files
+*.tfstate
+*.tfstate.*
+
+# Private SSH keys (never commit private keys!)
+terra-key-ec2
+*.pem
+*.key
+
+# Crash log files
+crash.log
+crash.*.log
+
+# Sensitive variable files (if any)
+*.tfvars
+
